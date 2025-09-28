@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buttons</title>
+    <style>
+        body {
+            background-color: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            gap: 30px;
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+        }
+
+        .Amazon {
+            background-color: black;
+            color: white;
+        }
+
+        .Amazon:hover {
+            background-color: #e68a00;
+        }
+
+        .Request {
+            background-color: #007bff;
+            color: white;
+        }
+
+        .Request:hover {
+            background-color: #0056b3;
+        }
+
+        .Buy {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .Buy:hover {
+            background-color: #1e7e34;
+        }
+
+        .Submit {
+            background-color: #ffc107;
+            color: black;
+        }
+
+        .Submit:hover {
+            background-color: #e0a800;
+        }
+
+    </style>
+</head>
+<body>
+    
+        <button class="Amazon">Amazon</button>
+        <br>
+
+        <button class="Request">Request Now</button>
+        <br>
+
+        <button class="Buy">Buy Now</button>
+        <br>
+
+        <button class="Submit">Add to cart</button>
+
+    
+</body>
+</html>
